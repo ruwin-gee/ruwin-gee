@@ -48,12 +48,14 @@ public class RuWinGeenura implements SoftwareDeveloper {
       <h3>🔌 Products API</h3>
       <p>A Java backend API project. The repository includes design notes, testing notes, UML documentation and Postman resources.</p>
       <p><a href="https://github.com/ruwin-gee/products-api">View repository →</a></p>
+        <br>
       <sub>Java · Maven · API Testing</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🎂 Ishu Creations</h3>
       <p>A multi-page website for a homemade cakes and customised gifts business, with product information and customer enquiry features.</p>
       <p><a href="https://github.com/ruwin-gee/Ishu-Creations">View repository →</a> · <a href="ishucreations.netlify.app">Live website →</a></p>
+        <br>
       <sub>HTML · CSS · JavaScript</sub>
     </td>
   </tr>
