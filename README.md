@@ -58,11 +58,8 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 <div align="center">
   <br />
-  <img src="https://komarev.com/ghpvc/?username=ruwin-gee&style=flat-square&color=0F766E&label=PROFILE+VIEWS" alt="Profile views" />
-  <br /><br />
   <em>"Design with purpose. Build with curiosity. Improve every day."</em>
   <br /><br />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:0F766E,100:06B6D4&height=100&section=footer" alt="Decorative footer" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:8B5CF6&height=100&section=footer" width="100%" alt="">
