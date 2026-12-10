@@ -77,8 +77,8 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=ruwin-gee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="50%" height="170">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruwin-gee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="50%" height="170">
+<img src="https://github-stats-extended.vercel.app/api?username=ruwin-gee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="48%" height="170">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruwin-gee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="48%" height="170">
 
 <img src="https://streak-stats.demolab.com/?user=ruwin-gee&theme=tokyonight&hide_border=true" alt="Contribution streak">
 
