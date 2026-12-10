@@ -26,7 +26,7 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,py,js,ts,react,html,css,mysql,maven,git,github,postman&perline=7" alt="Java, Spring, Python, JavaScript, TypeScript, React, HTML, CSS, MySQL, Maven, Git, GitHub, Postman">
+<img src="https://skillicons.dev/icons?i=java,spring,py,js,ts,react,html,css,mysql,maven,git,github,postman,cloudflare,figma,tailwind&perline=8" alt="Java, Spring, Python, JavaScript, TypeScript, React, HTML, CSS, MySQL, Maven, Git, GitHub, Postman, Cloudflare">
 
 ![Pascal](https://img.shields.io/badge/Pascal-E3F171?style=for-the-badge&logoColor=black)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-8B5CF6?style=for-the-badge)
