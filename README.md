@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="RuWin Geenura, Software Developer" width="100%">
+<img src="assets/banner.svg" alt="RuWin Geenura, Software Engineering Undergraduate" width="100%">
 
 <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+ideas+into+software;Java+%7C+Python+%7C+React+%7C+TypeScript;Exploring+Backend+Development+%26+Machine+Learning;Always+Learning.+Always+Building.">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+ideas+into+software;Java+%7C+Python+%7C+React+%7C+TypeScript;Exploring+Backend+Development+%26+Machine+Learning;Always+Learning.+Always+Building." alt="Animated introduction" />
