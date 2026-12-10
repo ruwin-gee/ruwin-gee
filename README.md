@@ -51,7 +51,7 @@ public class RuWinGeenura implements SoftwareDeveloper {
     <td width="50%" valign="top">
       <h3>🎂 Ishu Creations</h3>
       <p>A multi-page website for a homemade cakes and customised gifts business, with product information and customer enquiry features.</p>
-      <p><a href="https://github.com/ruwin-gee/Ishu-Creations">View repository →</a></p>
+      <p><a href="https://github.com/ruwin-gee/Ishu-Creations">View repository →</a>· <a href="ishucreations.netlify.app">Live website →</a></p>
       <sub>HTML · CSS · JavaScript</sub>
     </td>
   </tr>
