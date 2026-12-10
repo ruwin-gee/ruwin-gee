@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="RuWin Geenura, Software Developer" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+RuWin+Geenura;Java+%26+Spring+Boot+developer;React+%26+TypeScript+builder;Machine+learning+%26+system+design" alt="Typing intro">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+RuWin+Geenura;Java+%26+Spring+Boot+developer" alt="Hi, I'm RuWin Geenura; Java and Spring Boot developer">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ruwin-geenura)
 [![Gmail](https://img.shields.io/badge/Gmail-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruwingeenurak@gmail.com)
@@ -77,8 +77,8 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=ruwin-gee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruwin-gee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
+<img src="https://github-stats-extended.vercel.app/api?username=ruwin-gee&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="49%" height="170">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruwin-gee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="49%" height="170">
 
 <img src="https://streak-stats.demolab.com/?user=ruwin-gee&theme=tokyonight&hide_border=true" alt="Contribution streak">
 
