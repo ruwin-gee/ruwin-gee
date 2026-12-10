@@ -84,7 +84,7 @@ public class RuWinGeenura implements SoftwareDeveloper {
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruwin-gee&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="48%" height="170">
 
 <img src="https://streak-stats.demolab.com/?user=ruwin-gee&theme=tokyonight&hide_border=true" alt="Contribution streak">
-
+<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruwin-gee/abozanona/output/galaga-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruwin-gee/abozanona/output/galaga-contribution-graph.svg">
