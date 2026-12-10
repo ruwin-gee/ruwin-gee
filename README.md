@@ -88,7 +88,6 @@ public class RuWinGeenura implements SoftwareDeveloper {
 <div align="center">
   <br />
   <em>"Design with purpose. Build with curiosity. Improve every day."</em>
-  <br /><br />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:8B5CF6&height=100&section=footer" width="100%" alt="">
