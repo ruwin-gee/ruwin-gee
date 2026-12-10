@@ -2,7 +2,9 @@
 
 <img src="assets/banner.svg" alt="RuWin Geenura, Software Developer" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+RuWin+Geenura;Java+%26+Spring+Boot+developer" alt="Hi, I'm RuWin Geenura; Java and Spring Boot developer">
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+ideas+into+software;Java+%7C+Python+%7C+React+%7C+TypeScript;Exploring+Backend+Development+%26+Machine+Learning;Always+Learning.+Always+Building.">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+ideas+into+software;Java+%7C+Python+%7C+React+%7C+TypeScript;Exploring+Backend+Development+%26+Machine+Learning;Always+Learning.+Always+Building." alt="Animated introduction" />
+  </a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ruwin-geenura)
 [![Gmail](https://img.shields.io/badge/Gmail-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruwingeenurak@gmail.com)
