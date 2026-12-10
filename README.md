@@ -65,6 +65,7 @@ public class RuWinGeenura implements SoftwareDeveloper {
     <td width="50%" valign="top">
       <h3>✨ More Projects</h3>
       <p>I'm continuously experimenting with technologies, strengthening my fundamentals and building new projects.</p>
+        <br>
       <p><a href="https://github.com/ruwin-gee?tab=repositories">Explore all repositories →</a></p>
       <sub>Learning · Building · Improving</sub>
     </td>
