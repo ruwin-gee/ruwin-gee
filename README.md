@@ -86,9 +86,9 @@ public class RuWinGeenura implements SoftwareDeveloper {
 <img src="https://streak-stats.demolab.com/?user=ruwin-gee&theme=tokyonight&hide_border=true" alt="Contribution streak">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/[ruwin-gee]/[ruwin-gee]/output/[galaga]-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/[ruwin-gee]/[ruwin-gee]/output/[galaga]-contribution-graph.svg">
-  <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/[ruwin-gee]/[ruwin-gee]/output/[galaga]-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/galaga-contribution-graph.svg">
+  <img alt="[game-name] contribution graph" src="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/galaga-contribution-graph.svg">
 </picture>
 
 <div align="center">
