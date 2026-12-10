@@ -50,29 +50,6 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 ## 🕹️ Arcade
 
-### 👾 My contributions, as games
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/pacman-contribution-graph-dark.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/pacman-contribution-graph.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/breakout-contribution-graph-dark.svg">
-  <img alt="breakout contribution graph" src="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/breakout-contribution-graph.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/galaga-contribution-graph-dark.svg">
-  <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/galaga-contribution-graph.svg">
-</picture>
-
-<img src="https://raw.githubusercontent.com/ruwin-gee/ruwin-gee/output/snake.svg" alt="Snake eating my contributions">
-
-</div>
-
 ### 💣 Minesweeper
 Click a square to open it. There are **3 mines**. Tip: the top-left corner is safe.
 
@@ -200,56 +177,6 @@ Click a square to open it. There are **3 mines**. Tip: the top-left corner is sa
 
 </details>
 </blockquote>
-</details>
-
-### 🧠 Guess the output
-
-<details><summary><b>☕ Java</b></summary>
-
-```java
-Integer a = 127, b = 127;
-Integer c = 128, d = 128;
-System.out.println(a == b);
-System.out.println(c == d);
-```
-
-<details><summary>👀 Reveal answer</summary>
-
-`true` then `false` (default JVM settings). Integers from -128 to 127 are cached, and `==` compares references.
-
-</details>
-</details>
-
-<details><summary><b>🐍 Python</b></summary>
-
-```python
-def add(x, items=[]):
-    items.append(x)
-    return items
-
-print(add(1))
-print(add(2))
-```
-
-<details><summary>👀 Reveal answer</summary>
-
-`[1]` then `[1, 2]`. The default list is created once and reused.
-
-</details>
-</details>
-
-<details><summary><b>🟨 JavaScript</b></summary>
-
-```javascript
-console.log("5" + 3);
-console.log("5" - 3);
-```
-
-<details><summary>👀 Reveal answer</summary>
-
-`53` then `2`. `+` joins strings, while `-` converts them to numbers.
-
-</details>
 </details>
 
 ## 📊 GitHub stats
