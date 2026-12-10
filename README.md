@@ -40,12 +40,38 @@ public class RuWinGeenura implements SoftwareDeveloper {
 
 ## 📌 Featured projects
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔌 Products API</h3>
+      <p>A Java backend API project. The repository includes design notes, testing notes, UML documentation and Postman resources.</p>
+      <p><a href="https://github.com/ruwin-gee/products-api">View repository →</a></p>
+      <sub>Java · Maven · API Testing</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎂 Ishu Creations</h3>
+      <p>A multi-page website for a homemade cakes and customised gifts business, with product information and customer enquiry features.</p>
+      <p><a href="https://github.com/ruwin-gee/Ishu-Creations">View repository →</a></p>
+      <sub>HTML · CSS · JavaScript</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏍️ RoadYo — Smart Helmet Landing Page</h3>
+      <p>A responsive landing page for RoadYo, a smart helmet concept designed to improve rider safety through features such as drowsiness detection, crash alerts, GPS tracking and hands-free controls.</p>
+      <p><a href="https://github.com/ruwin-gee/RoadYo_Landing_Page_Online">View repository →</a> · <a href="https://roadyo.lk">Live website →</a></p>
+      <sub>React · TypeScript · TanStack Start · Cloudflare</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ More Projects</h3>
+      <p>I'm continuously experimenting with technologies, strengthening my fundamentals and building new projects.</p>
+      <p><a href="https://github.com/ruwin-gee?tab=repositories">Explore all repositories →</a></p>
+      <sub>Learning · Building · Improving</sub>
+    </td>
+  </tr>
+</table>
 
-[![products-api](https://github-stats-extended.vercel.app/api/pin/?username=ruwin-gee&repo=products-api&theme=tokyonight&hide_border=true)](https://github.com/ruwin-gee/products-api)
-[![RoadYo](https://github-stats-extended.vercel.app/api/pin/?username=ruwin-gee&repo=Roadyo_Landing_Page&theme=tokyonight&hide_border=true)](https://github.com/ruwin-gee/Roadyo_Landing_Page)
-
-</div>
+---
 
 ## 📊 GitHub stats
 
