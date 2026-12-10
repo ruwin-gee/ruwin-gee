@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="RuWin Geenura, Software Developer">
+<style>
+.name{font:700 58px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#f8fafc;letter-spacing:1px}
+.role{font:400 24px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#7dd3fc}
+.meta{font:400 17px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#94a3b8}
+.link{stroke:#38bdf8;stroke-width:1.2;stroke-dasharray:5 7;opacity:.45;animation:flow 3s linear infinite}
+.node{fill:#0f172a;stroke:#7dd3fc;stroke-width:2;animation:pulse 4s ease-in-out infinite}
+.fade{animation:rise 1.2s ease-out both}
+.d1{animation-delay:.3s}.d2{animation-delay:.6s}
+.bar{transform-origin:72px 0;animation:grow 1.4s .4s ease-out both}
+@keyframes flow{to{stroke-dashoffset:-24}}
+@keyframes pulse{0%,100%{stroke-opacity:.35}50%{stroke-opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#16294d"/></linearGradient>
+</defs>
+<rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+<g class="link">
+<path d="M830 80 L930 150 M830 220 L930 150 M930 150 L1030 70 M930 150 L1030 150 M930 150 L1030 230 M1030 70 L1130 150 M1030 150 L1130 150 M1030 230 L1130 150" fill="none"/>
+</g>
+<circle class="node" cx="830" cy="80" r="11"/>
+<circle class="node" cx="830" cy="220" r="11" style="animation-delay:-1s"/>
+<circle class="node" cx="930" cy="150" r="15" style="animation-delay:-2s"/>
+<circle class="node" cx="1030" cy="70" r="11" style="animation-delay:-3s"/>
+<circle class="node" cx="1030" cy="150" r="11" style="animation-delay:-.5s"/>
+<circle class="node" cx="1030" cy="230" r="11" style="animation-delay:-1.5s"/>
+<circle class="node" cx="1130" cy="150" r="13" style="animation-delay:-2.5s"/>
+<g class="fade"><text class="name" x="70" y="125">RuWin Geenura</text></g>
+<rect class="bar" x="72" y="147" width="96" height="4" rx="2" fill="#38bdf8"/>
+<g class="fade d1"><text class="role" x="72" y="192">Software Developer  |  Java  ·  Full Stack  ·  ML</text></g>
+<g class="fade d2"><text class="meta" x="72" y="230">University of Westminster</text></g>
+</svg>
